@@ -1,5 +1,5 @@
 classDiagram
-\\mermaid
+```mermaid
     %% Clases con atributos y métodos
     Cliente : -String nombre
     Cliente : -String email
@@ -23,4 +23,4 @@ classDiagram
     Pedido "1" *-- "1..*" LineaPedido : contiene >
     LineaPedido "1" -- "1" Producto : refiere >
     Producto "1" o-- "0..*" LineaPedido : aparece en >
-\\
+```
