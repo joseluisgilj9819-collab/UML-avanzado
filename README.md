@@ -1,5 +1,7 @@
 classDiagram
 ```mermaid
+classDiagram
+
     %% Clases con atributos y métodos
     Cliente : -String nombre
     Cliente : -String email
